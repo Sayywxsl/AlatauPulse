@@ -10,14 +10,5 @@
     · typedRoutes
 
  ✓ Starting...
- ✓ Ready in 3s
- ○ Compiling / ...
- ✓ Compiled / in 1533ms (619 modules)
- GET / 200 in 1685ms
- GET / 200 in 1691ms
- ○ Compiling /api/incidents ...
- ✓ Compiled /api/incidents in 515ms (387 modules)
- GET /api/incidents?district=Gate&type=water 200 in 602ms
- GET /api/incidents 200 in 604ms
- ✓ Compiled in 252ms (706 modules)
- ✓ Compiled in 291ms (319 modules)
+ ✓ Ready in 1611ms
+^C^C
